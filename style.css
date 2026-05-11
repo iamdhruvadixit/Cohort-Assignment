@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: #f4e2ab;
+    padding: 20px;
+}
+.section1{
+    width: 60%;
+    height:100%;
+    background-color: rgb(252, 198, 12);
+    padding: 20px;
+}
+
+.section2{
+    width: 40%;
+    height:100%;
+    padding: 1px;
+}
+.imgdiv{
+    position: absolute;
+    width: auto;
+    height: 550px;
+    left: 46.5%;
+    top: 30%;
+}
+.imgdiv img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.logo{
+    width: 100%;
+    height: 20%;
+    padding: 10px;
+}
+.logo img{
+    height: 100%;
+    width: 30%;
+    object-fit: cover;
+}
+.hero{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
+    gap: 20px;
+}
+.hero h3{
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 5px;
+    font-size: 15px;
+    margin-left: 10px;
+    
+
+}
+.hero h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 155px;
+    text-transform: capitalize;
+}
+.hero h4{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    font-weight: 100;
+    letter-spacing: 1px;
+    
+    }
+.bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 10px;
+    gap: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.logo2{
+    width: 100%;
+    height: 20%;
+    padding: 50px ;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    font-size: 50px;
+}
+.side{
+    height: 40%;
+    width: 10px;
+    margin-left: 90%;
+    margin-top: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: flex-start;
+}
+.active{
+    height: 13px;
+    width: 13px;
+    background-color: black;
+    border-radius: 50%;
+}
+.rest{
+    height: 11px;
+    width: 11px;
+    background-color:rgb(252, 198, 12);
+    border-radius: 50%;
+}
